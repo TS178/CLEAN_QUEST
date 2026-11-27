@@ -1,1 +1,15 @@
 tests/e2e/out/
+
+# 説明書・制作の記録・運用の道具・試験・確認用ページは公開しない（手元だけに残す）
+README.md
+BEACH_CLEAN_PET_CLAUDE_CODE.md
+docs/
+tests/
+tools/
+output/
+preview-*.html
+pet-texture-demo.html
+*.xlsx
+*.docx
+*.pptx
+~$*
